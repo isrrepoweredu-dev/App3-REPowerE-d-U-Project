@@ -8,6 +8,7 @@ public class EditModeHouse : MonoBehaviour
     public GameObject[] subparts;
 
     public GameObject interactableObjects;
+    public GameObject texts;
 
     [Tooltip("How far each part should rise")]
     public float riseHeight = 0.5f;
@@ -23,11 +24,6 @@ public class EditModeHouse : MonoBehaviour
 
     public void StartDisassembly()
     {
-        if (subparts.Length != 6)
-        {
-            Debug.LogError("You must assign exactly 4 subparts.");
-            return;
-        }
 
         StartCoroutine(DisassembleSequence());
     }
@@ -36,18 +32,13 @@ public class EditModeHouse : MonoBehaviour
     {
         // Move parts 0 and 1 together
         StartCoroutine(RiseAndDeactivate(subparts[0]));
+        yield return new WaitForSeconds(1f);
         StartCoroutine(RiseAndDeactivate(subparts[1]));
         StartCoroutine(RiseAndDeactivate(subparts[2]));
-
-        yield return new WaitForSeconds(2f); // slight delay before starting next
-
-        // Part 2
-        StartCoroutine(RiseAndDeactivate(subparts[3]));
-        StartCoroutine(RiseAndDeactivate(subparts[4]));
-
         yield return new WaitForSeconds(2f);
-        // Part 3
-        yield return StartCoroutine(RiseAndDeactivate(subparts[5]));
+        texts.SetActive(true);
+
+
 
         yield return StartCoroutine(ActivateInteractableAssets(interactableObjects));
     }
