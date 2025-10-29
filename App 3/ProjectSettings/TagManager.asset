@@ -5,6 +5,11 @@ TagManager:
   serializedVersion: 2
   tags:
   - InteractableAppliance
+  - infoev
+  - inforefri
+  - infowash
+  - infoac
+  - infodish
   layers:
   - Default
   - TransparentFX
