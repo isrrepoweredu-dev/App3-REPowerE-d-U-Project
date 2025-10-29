@@ -13,11 +13,6 @@ public class DialogueManager : MonoBehaviour
     public Button nextButton;
     public TextMeshProUGUI nextButtonText; // Changed to TMP
 
-    public GameObject dishwasher;
-    public GameObject washingmachine;
-    public GameObject acunit;
-    public GameObject simulate;
-
     [Header("Typewriter Effect")]
     public float typingSpeed = 0.05f; // Time between characters
 
@@ -55,34 +50,11 @@ public class DialogueManager : MonoBehaviour
             Debug.LogError("Invalid dialogue index");
             return;
         }
-        if(index == 3)
-        {
-            simulate.SetActive(true);
-        }
-        if(index == 7)
-        {
-            washingmachine.SetActive(true);
-        }
-        if (index == 8)
-        {
-            washingmachine.SetActive(false);
-            acunit.SetActive(true);
-        }
-        if (index == 9)
-        {
-            acunit.SetActive(false);
-            dishwasher.SetActive(true);
-        }
-        if (index == 10)
-        {
-            
-            dishwasher.SetActive(false);
-        }
 
         // Disable next button while typing
         if (nextButton != null)
         {
-            //nextButton.interactable = false;
+            nextButton.interactable = false;
         }
 
         // Start the typewriter effect
@@ -237,5 +209,6 @@ public class DialogueManager : MonoBehaviour
             NextDialogue();
         }
     }
+
 
 }
