@@ -241,6 +241,14 @@ MonoBehaviour:
   - Several recommended scheduling routines will appear for each appliance. Review
     the available options and select the schedules that aim to maximize energy savings
     and flexibility within this scenario.
+  infoacPanel: {fileID: 1113521294}
+  infowashPanel: {fileID: 651275652}
+  infochargPanel: {fileID: 2090639571}
+  infoevPanel: {fileID: 2090639571}
+  inforefriPanel: {fileID: 1495186780}
+  infodishPanel: {fileID: 300971068}
+  defaultMaterial: {fileID: 2100000, guid: 1df6642eb7de02e47a0d56c98b427a58, type: 2}
+  specialMaterial: {fileID: 2100000, guid: 568ad4e7a02c8cf4d9fa4f08f6fa133f, type: 2}
 --- !u!4 &36251933
 Transform:
   m_ObjectHideFlags: 0

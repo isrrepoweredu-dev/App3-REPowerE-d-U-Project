@@ -10,6 +10,7 @@ TagManager:
   - infowash
   - infoac
   - infodish
+  - spawned
   layers:
   - Default
   - TransparentFX

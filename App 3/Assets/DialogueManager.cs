@@ -9,31 +9,122 @@ public class DialogueManager : MonoBehaviour
 {
     [Header("UI References")]
     public GameObject dialoguePanel;
-    public TextMeshProUGUI dialogueText; // Changed to TMP
+    public TextMeshProUGUI dialogueText;
     public Button nextButton;
-    public TextMeshProUGUI nextButtonText; // Changed to TMP
+    public TextMeshProUGUI nextButtonText;
 
     [Header("Typewriter Effect")]
-    public float typingSpeed = 0.05f; // Time between characters
+    public float typingSpeed = 0.05f;
 
     [Header("Dialogue Content")]
     [TextArea(3, 10)]
-    public string[] dialogues; // Set this in the Inspector
+    public string[] dialogues;
+
+    [Header("Info Panels (assign in Inspector)")]
+    public GameObject infoacPanel;
+    public GameObject infowashPanel;
+    public GameObject infochargPanel;
+    public GameObject infoevPanel;
+    public GameObject inforefriPanel;
+    public GameObject infodishPanel;
+
+    [Header("Materials")]
+    public Material defaultMaterial;
+    public Material specialMaterial;
 
     private int currentDialogueIndex = 0;
     private bool isTyping = false;
     private Coroutine typingCoroutine;
 
+    private Dictionary<string, GameObject> tagToPanel;
+    private GameObject currentlyHighlighted;
+
+    private bool allowInfoInteraction = false;
+
+    public static DialogueManager Instance { get; private set; }
+
     void Start()
     {
-        // Initialize the dialogue system
+        Instance = this;
+
         if (nextButton != null)
-        {
             nextButton.onClick.AddListener(NextDialogue);
+
+        StartDialogue();
+
+        // Set up tag to panel mapping
+        tagToPanel = new Dictionary<string, GameObject>
+        {
+            { "infoac", infoacPanel },
+            { "infowash", infowashPanel },
+            { "infocharg", infochargPanel },
+            { "inforefri", inforefriPanel },
+            { "infodish", infodishPanel }
+        };
+
+        foreach (var panel in tagToPanel.Values)
+            panel.SetActive(false);
+    }
+
+    void Update()
+    {
+        if (!allowInfoInteraction) return;
+
+        if (Input.touchCount > 0 && Input.GetTouch(0).phase == TouchPhase.Began)
+        {
+            Ray ray = Camera.main.ScreenPointToRay(Input.GetTouch(0).position);
+            if (Physics.Raycast(ray, out RaycastHit hit))
+            {
+                GameObject hitObj = hit.collider.gameObject;
+
+                // Check if any parent has the "spawned" tag
+                if (IsChildOfTag(hitObj.transform, "spawned") && tagToPanel.ContainsKey(hitObj.tag))
+                {
+                    HandleInfoSelection(hitObj);
+                }
+            }
         }
 
-        // Start with the first dialogue
-        StartDialogue();
+        // Allow keyboard skip for testing
+        if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return))
+            NextDialogue();
+    }
+
+    // Utility: check if obj is child (or grandchild, etc) of something tagged "spawned"
+    private bool IsChildOfTag(Transform obj, string tag)
+    {
+        while (obj != null)
+        {
+            if (obj.CompareTag(tag))
+                return true;
+            obj = obj.parent;
+        }
+        return false;
+    }
+
+    private void HandleInfoSelection(GameObject selectedObj)
+    {
+        // Reset previous highlight
+        if (currentlyHighlighted != null && currentlyHighlighted != selectedObj)
+        {
+            Renderer prevRenderer = currentlyHighlighted.GetComponent<Renderer>();
+            if (prevRenderer != null)
+                prevRenderer.material = defaultMaterial;
+        }
+
+        // Set selected to special
+        Renderer renderer = selectedObj.GetComponent<Renderer>();
+        if (renderer != null)
+            renderer.material = specialMaterial;
+
+        currentlyHighlighted = selectedObj;
+
+        // Show only selected panel
+        foreach (var panel in tagToPanel.Values)
+            panel.SetActive(false);
+
+        if (tagToPanel.TryGetValue(selectedObj.tag, out GameObject panelToShow))
+            panelToShow.SetActive(true);
     }
 
     public void StartDialogue()
@@ -51,17 +142,12 @@ public class DialogueManager : MonoBehaviour
             return;
         }
 
-        // Disable next button while typing
         if (nextButton != null)
-        {
             nextButton.interactable = false;
-        }
 
-        // Start the typewriter effect
         if (typingCoroutine != null)
-        {
             StopCoroutine(typingCoroutine);
-        }
+
         typingCoroutine = StartCoroutine(TypeText(dialogues[index]));
     }
 
@@ -70,12 +156,11 @@ public class DialogueManager : MonoBehaviour
         isTyping = true;
         dialogueText.text = "";
 
-        // Parse rich text tags properly
         string visibleText = "";
         string richTextTag = "";
         bool insideTag = false;
 
-        foreach (char letter in text.ToCharArray())
+        foreach (char letter in text)
         {
             if (letter == '<')
             {
@@ -108,19 +193,14 @@ public class DialogueManager : MonoBehaviour
 
         isTyping = false;
 
-        // Enable next button after typing is complete
         if (nextButton != null)
-        {
             nextButton.interactable = true;
-        }
 
-        // Call any functionality specific to this dialogue
         OnDialogueDisplayed(currentDialogueIndex);
     }
 
     public void NextDialogue()
     {
-        // If still typing, complete the text immediately
         if (isTyping)
         {
             CompleteText();
@@ -129,34 +209,26 @@ public class DialogueManager : MonoBehaviour
 
         currentDialogueIndex++;
 
-        // Check if we've reached the end of dialogues
         if (currentDialogueIndex >= dialogues.Length)
         {
             EndDialogue();
             return;
         }
 
-        // Show the next dialogue
         ShowDialogue(currentDialogueIndex);
     }
 
     private void CompleteText()
     {
         if (typingCoroutine != null)
-        {
             StopCoroutine(typingCoroutine);
-        }
 
         dialogueText.text = dialogues[currentDialogueIndex];
         isTyping = false;
 
-        // Enable next button
         if (nextButton != null)
-        {
             nextButton.interactable = true;
-        }
 
-        // Call any functionality specific to this dialogue
         OnDialogueDisplayed(currentDialogueIndex);
     }
 
@@ -166,49 +238,19 @@ public class DialogueManager : MonoBehaviour
         OnDialogueEnd();
     }
 
-    // Override this method to add functionality when a dialogue is displayed
     protected virtual void OnDialogueDisplayed(int dialogueIndex)
     {
-        switch (dialogueIndex)
+        Debug.Log($"Dialogue {dialogueIndex + 1} displayed.");
+
+        // Enable interaction after Dialogue 1 (index 1 = second dialogue)
+        if (dialogueIndex == 1)
         {
-            case 0:
-                // Add functionality for dialogue 1 here
-                Debug.Log("Dialogue 1 displayed");
-                break;
-
-            case 1:
-                // Add functionality for dialogue 2 here
-                Debug.Log("Dialogue 2 displayed");
-                break;
-
-            case 2:
-                // Add functionality for dialogue 3 here
-                Debug.Log("Dialogue 3 displayed");
-                break;
-
-            case 3:
-                // Add functionality for dialogue 4 here
-                Debug.Log("Dialogue 4 displayed");
-                break;
+            allowInfoInteraction = true;
         }
     }
 
-    // Override this method to add functionality when the dialogue ends
     protected virtual void OnDialogueEnd()
     {
-        Debug.Log("Dialogue ended");
-        // Add any final functionality here
+        Debug.Log("Dialogue ended.");
     }
-
-    // Optional: Skip dialogue with keyboard
-    void Update()
-    {
-        // Allow skipping with spacebar or enter
-        if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return))
-        {
-            NextDialogue();
-        }
-    }
-
-
 }
