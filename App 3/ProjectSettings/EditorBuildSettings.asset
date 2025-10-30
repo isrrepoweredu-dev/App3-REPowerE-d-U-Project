@@ -18,6 +18,9 @@ EditorBuildSettings:
     path: Assets/Scenes/scenemain.unity
     guid: 5626660432b551a4d965ce6f1f4f29f2
   - enabled: 1
+    path: Assets/Scenes/inverno.unity
+    guid: c481f8870d2798c47bf36936acbcfbb4
+  - enabled: 1
     path: Assets/General Scripts/results.unity
     guid: 0e5add1b083c32843b5abb0b5e0b2866
   m_configObjects:
