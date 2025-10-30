@@ -11,6 +11,7 @@ TagManager:
   - infoac
   - infodish
   - spawned
+  - infocharg
   layers:
   - Default
   - TransparentFX

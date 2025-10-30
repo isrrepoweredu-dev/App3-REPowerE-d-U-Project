@@ -143,7 +143,9 @@ public class DialogueManager : MonoBehaviour
         }
 
         if (nextButton != null)
-            nextButton.interactable = false;
+        {
+            //nextButton.interactable = false;
+        }
 
         if (typingCoroutine != null)
             StopCoroutine(typingCoroutine);
