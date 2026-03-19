@@ -1032,7 +1032,188 @@ MonoBehaviour:
   dialogueText: {fileID: 1438768641}
   nextButton: {fileID: 1438768640}
   nextButtonText: {fileID: 1438768638}
+  housemanipulation: {fileID: 0}
+  wash1: {fileID: 461360720}
+  wash2: {fileID: 261269046}
+  wash3: {fileID: 847336309}
+  wash4: {fileID: 1387823218}
+  wash5: {fileID: 960531916}
+  washtwo1: {fileID: 425664726}
+  washtwo2: {fileID: 1622743687}
+  washtwo3: {fileID: 22566112}
+  washtwo4: {fileID: 364290358}
+  washtwo5: {fileID: 1291169456}
+  washtree1: {fileID: 877921747}
+  washtree2: {fileID: 1291077520}
+  washtree3: {fileID: 951188589}
+  washtree4: {fileID: 934935555}
+  washtree5: {fileID: 132017648}
+  washingbutton1t1: {fileID: 1785946904}
+  washingbutton1t2: {fileID: 240767119}
+  washingbutton2t1: {fileID: 967130055}
+  washingbutton2t2: {fileID: 1009454270}
+  washingbutton3t1: {fileID: 927339047}
+  washingbutton3t2: {fileID: 756351945}
+  washingtxt1: {fileID: 1165001322}
+  washingtxt2: {fileID: 366738379}
+  dish1: {fileID: 1492257413}
+  dish2: {fileID: 252533449}
+  dish3: {fileID: 656093628}
+  dish4: {fileID: 512901090}
+  dish5: {fileID: 695216594}
+  dishtwo1: {fileID: 1616330713}
+  dishtwo2: {fileID: 1362622822}
+  dishtwo3: {fileID: 573522892}
+  dishtwo4: {fileID: 173236611}
+  dishtwo5: {fileID: 1648502081}
+  dishtree1: {fileID: 343455976}
+  dishtree2: {fileID: 1003508430}
+  dishtree3: {fileID: 792162630}
+  dishtree4: {fileID: 1792082965}
+  dishtree5: {fileID: 1075481918}
+  dishingbutton1t1: {fileID: 788512908}
+  dishingbutton1t2: {fileID: 1914574046}
+  dishingbutton2t1: {fileID: 1094537362}
+  dishingbutton2t2: {fileID: 1333950452}
+  dishingbutton3t1: {fileID: 1078031009}
+  dishingbutton3t2: {fileID: 1166632735}
+  dishingtxt1: {fileID: 1887850257}
+  dishingtxt2: {fileID: 961453983}
+  ac1: {fileID: 788360152}
+  ac2: {fileID: 1766273675}
+  ac3: {fileID: 152987025}
+  ac4: {fileID: 333429450}
+  ac5: {fileID: 1506226141}
+  actwo1: {fileID: 1760450236}
+  acwo2: {fileID: 1257512656}
+  actwo3: {fileID: 1098659203}
+  actwo4: {fileID: 1924690947}
+  actwo5: {fileID: 33628227}
+  actree1: {fileID: 904974593}
+  actree2: {fileID: 35138096}
+  actree3: {fileID: 1426903428}
+  actree4: {fileID: 780351667}
+  actree5: {fileID: 1100139074}
+  acingbutton1t1: {fileID: 163490366}
+  acingbutton1t2: {fileID: 1871385531}
+  acingbutton2t1: {fileID: 1107575473}
+  acingbutton2t2: {fileID: 959184661}
+  acingbutton3t1: {fileID: 494534301}
+  acingbutton3t2: {fileID: 1642284777}
+  acingtxt1: {fileID: 1534396259}
+  acingtxt2: {fileID: 711965419}
+  ev1: {fileID: 1774042011}
+  ev2: {fileID: 2089862655}
+  ev3: {fileID: 17116855}
+  ev4: {fileID: 857318933}
+  ev5: {fileID: 1136122862}
+  evtwo1: {fileID: 1584236647}
+  evwo2: {fileID: 1417378571}
+  evtwo3: {fileID: 2084595647}
+  evtwo4: {fileID: 1446608862}
+  evtwo5: {fileID: 521597103}
+  evtree1: {fileID: 1293740537}
+  evtree2: {fileID: 1102538758}
+  evtree3: {fileID: 1701498753}
+  evtree4: {fileID: 471455778}
+  evtree5: {fileID: 1273881239}
+  evingbutton1t1: {fileID: 1517957680}
+  evingbutton1t2: {fileID: 1783278686}
+  evingbutton2t1: {fileID: 692199707}
+  evingbutton2t2: {fileID: 1587401642}
+  evingbutton3t1: {fileID: 2091266256}
+  evingbutton3t2: {fileID: 2103531813}
+  evingtxt1: {fileID: 1049461331}
+  evingtxt2: {fileID: 1353979471}
+  refringtxt1: {fileID: 666282519}
+  refringtxt2: {fileID: 46547926}
+  refrigeratorpop: {fileID: 1312756115}
+  washingpop: {fileID: 1530667225}
+  evchargerpop: {fileID: 149771712}
+  acunitpop: {fileID: 457768461}
+  dishwasherpop: {fileID: 844476854}
+  finishresultspop: {fileID: 34835968}
   typingSpeed: 1e-20
+  dialogues_EN: []
+  dialogues_PT:
+  - "Primeiro, procura por superf\xEDcies planas no teu quarto e aguarda que superf\xEDcies
+    verdes carreguem e apare\xE7am no ecr\xE3. Depois, podes tocar numa dessas superf\xEDcies
+    onde queres apresentar a experi\xEAncia."
+  - "Podes mover, rodar e redimensionar o modelo utilizando a tua m\xE3o. Quando
+    estiveres satisfeito, toca no bot\xE3o \u201CManipula\xE7\xE3o do Modelo\u201D
+    para desativar o movimento e fixar o sistema no lugar. Podes reativar a manipula\xE7\xE3o
+    mais tarde para reposicionar o modelo."
+  - "Selecionaste o cen\xE1rio \u201CDia de Inverno Frio\u201D. Nesta simula\xE7\xE3o,
+    ir\xE1s explorar como gerir de forma eficiente os eletrodom\xE9sticos e os sistemas
+    energ\xE9ticos da casa durante per\xEDodos de baixas temperaturas e elevada procura
+    de eletricidade."
+  - "Podes agora clicar na etiqueta de cada eletrodom\xE9stico para receber orienta\xE7\xF5es
+    personalizadas sobre como criar rotinas de agendamento energeticamente eficientes
+    com base no cen\xE1rio de ver\xE3o selecionado."
+  - "Para a maioria dos eletrodom\xE9sticos, um agendamento inteligente pode ajudar
+    a reduzir os custos de energia e aliviar a procura durante as horas de pico."
+  - "Ser\xE3o apresentadas v\xE1rias rotinas de agendamento recomendadas para cada
+    eletrodom\xE9stico. Analisa as op\xE7\xF5es dispon\xEDveis e seleciona os agendamentos
+    que visam maximizar a poupan\xE7a de energia e a flexibilidade dentro deste cen\xE1rio."
+  - "Quando terminares de selecionar as rotinas para cada eletrodom\xE9stico, podes
+    pressionar o bot\xE3o \u201CConcluir e Mostrar Resultados\u201D para visualizar
+    o resumo das rotinas."
+  dialogues_ES:
+  - "En primer lugar, busca superficies planas en tu habitaci\xF3n y espera a que
+    las superficies verdes se carguen y aparezcan en la pantalla. A continuaci\xF3n,
+    puedes tocar la superficie en la que deseas mostrar la experiencia."
+  - "Puede mover, girar y escalar el modelo utilizando gestos t\xE1ctiles. Cuando
+    est\xE9 satisfecho, pulse el bot\xF3n de manipulaci\xF3n del modelo para desactivar
+    el movimiento y bloquear el sistema en su posici\xF3n. Puede volver a activar
+    la manipulaci\xF3n m\xE1s tarde para cambiar la posici\xF3n del modelo.\r"
+  - "Ha seleccionado el escenario \xABD\xEDa fr\xEDo de invierno\xBB. En esta simulaci\xF3n,
+    explorar\xE1 c\xF3mo gestionar de manera eficiente los electrodom\xE9sticos y
+    los sistemas energ\xE9ticos durante los periodos de bajas temperaturas y picos
+    de demanda el\xE9ctrica."
+  - "Ahora puede hacer clic en la etiqueta de cada electrodom\xE9stico para recibir
+    orientaci\xF3n personalizada sobre c\xF3mo crear rutinas de programaci\xF3n energ\xE9ticamente
+    eficientes basadas en el escenario de verano seleccionado."
+  - "En la mayor\xEDa de los electrodom\xE9sticos, la programaci\xF3n inteligente
+    puede ayudar a reducir los costes energ\xE9ticos y aliviar la demanda durante
+    las horas punta."
+  - "Aparecer\xE1n varias rutinas de programaci\xF3n recomendadas para cada electrodom\xE9stico.
+    Revise las opciones disponibles y seleccione los horarios que permitan maximizar
+    el ahorro energ\xE9tico y la flexibilidad en este escenario."
+  - "Cuando haya terminado de seleccionar las rutinas para cada electrodom\xE9stico,
+    puede pulsar el bot\xF3n \xABFinalizar y mostrar resultados\xBB para ver el resumen
+    de la rutina."
+  dialogues_DE:
+  - "Suchen Sie zun\xE4chst nach ebenen Fl\xE4chen in Ihrem Raum. Warten Sie, bis
+    gr\xFCne Fl\xE4chen geladen werden und auf dem Bildschirm erscheinen. Tippen
+    Sie anschlie\xDFend auf die Fl\xE4che, auf der das AR-Modell angezeigt werden
+    soll."
+  - "Sie k\xF6nnen das Modell mit Touch-Gesten bewegen, drehen und skalieren. Wenn
+    Sie zufrieden sind, tippen Sie auf den Umschalter f\xFCr die Modellmanipulation,
+    um die Bewegung zu deaktivieren und das System zu fixieren. Sie k\xF6nnen die
+    Manipulation sp\xE4ter wieder aktivieren, um das Modell neu zu positionieren."
+  - "Sie haben das Szenario \u201EKalter Wintertag\u201C ausgew\xE4hlt. In dieser
+    Simulation lernen Sie, wie Sie Haushaltsger\xE4te und Energiesysteme w\xE4hrend
+    hoher Temperaturen und Spitzenlastzeiten effizient steuern."
+  - "Sie k\xF6nnen nun auf die Tags der einzelnen Ger\xE4te klicken, um ma\xDFgeschneiderte
+    Hinweise zu erhalten, wie energieeffiziente Zeitpl\xE4ne basierend auf dem ausgew\xE4hlten
+    Sommerszenario erstellt werden."
+  - "F\xFCr die meisten Ger\xE4te kann eine intelligente Zeitplanung helfen, Energiekosten
+    zu senken und die Netzlast w\xE4hrend Spitzenzeiten zu reduzieren."
+  - "F\xFCr jedes Ger\xE4t werden mehrere empfohlene Zeitpl\xE4ne angezeigt. \xDCberpr\xFCfen
+    Sie die verf\xFCgbaren Optionen und w\xE4hlen Sie die Zeitpl\xE4ne aus, die darauf
+    abzielen, Energieeinsparungen und Flexibilit\xE4t innerhalb dieses Szenarios
+    zu maximieren."
+  - "Nachdem Sie die Routinen f\xFCr jedes Ger\xE4t ausgew\xE4hlt haben, k\xF6nnen
+    Sie auf die Schaltfl\xE4che \u201EBeenden und Ergebnisse anzeigen\u201C dr\xFCcken,
+    um eine Zusammenfassung der Routinen zu erhalten."
+  dialogues_SK:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -16010,7 +16191,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMax.y
@@ -16018,7 +16199,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMin.y
@@ -16026,7 +16207,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 1041.694
+      value: 1041.6938
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_SizeDelta.y
@@ -16074,7 +16255,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 1280
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.y

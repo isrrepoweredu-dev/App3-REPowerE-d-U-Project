@@ -1033,6 +1033,86 @@ MonoBehaviour:
   nextButton: {fileID: 1438768640}
   nextButtonText: {fileID: 1438768638}
   typingSpeed: 1e-20
+  dialogues_EN: []
+  dialogues_PT:
+  - "Primeiro, procura por superf\xEDcies planas no teu quarto e aguarda que superf\xEDcies
+    verdes carreguem e apare\xE7am no ecr\xE3. Depois, podes tocar numa dessas superf\xEDcies
+    onde queres apresentar a experi\xEAncia."
+  - "Podes mover, rodar e redimensionar o modelo utilizando a tua m\xE3o. Quando
+    estiveres satisfeito, toca no bot\xE3o \u201CManipula\xE7\xE3o do Modelo\u201D
+    para desativar o movimento e fixar o sistema no lugar. Podes reativar a manipula\xE7\xE3o
+    mais tarde para reposicionar o modelo."
+  - "Selecionaste o cen\xE1rio \u201CDia de Inverno Frio\u201D. Nesta simula\xE7\xE3o,
+    ir\xE1s explorar como gerir de forma eficiente os eletrodom\xE9sticos e os sistemas
+    energ\xE9ticos da casa durante per\xEDodos de baixas temperaturas e elevada procura
+    de eletricidade."
+  - "Podes agora clicar na etiqueta de cada eletrodom\xE9stico para receber orienta\xE7\xF5es
+    personalizadas sobre como criar rotinas de agendamento energeticamente eficientes
+    com base no cen\xE1rio de ver\xE3o selecionado."
+  - "Para a maioria dos eletrodom\xE9sticos, um agendamento inteligente pode ajudar
+    a reduzir os custos de energia e aliviar a procura durante as horas de pico."
+  - "Ser\xE3o apresentadas v\xE1rias rotinas de agendamento recomendadas para cada
+    eletrodom\xE9stico. Analisa as op\xE7\xF5es dispon\xEDveis e seleciona os agendamentos
+    que visam maximizar a poupan\xE7a de energia e a flexibilidade dentro deste cen\xE1rio."
+  - "Quando terminares de selecionar as rotinas para cada eletrodom\xE9stico, podes
+    pressionar o bot\xE3o \u201CConcluir e Mostrar Resultados\u201D para visualizar
+    o resumo das rotinas."
+  dialogues_ES:
+  - "En primer lugar, busca superficies planas en tu habitaci\xF3n y espera a que
+    las superficies verdes se carguen y aparezcan en la pantalla. A continuaci\xF3n,
+    puedes tocar la superficie en la que deseas mostrar la experiencia."
+  - "Puede mover, girar y escalar el modelo utilizando gestos t\xE1ctiles. Cuando
+    est\xE9 satisfecho, pulse el bot\xF3n de manipulaci\xF3n del modelo para desactivar
+    el movimiento y bloquear el sistema en su posici\xF3n. Puede volver a activar
+    la manipulaci\xF3n m\xE1s tarde para cambiar la posici\xF3n del modelo.\r"
+  - "Ha seleccionado el escenario \xABD\xEDa fr\xEDo de invierno\xBB. En esta simulaci\xF3n,
+    explorar\xE1 c\xF3mo gestionar de manera eficiente los electrodom\xE9sticos y
+    los sistemas energ\xE9ticos durante los periodos de bajas temperaturas y picos
+    de demanda el\xE9ctrica."
+  - "Ahora puede hacer clic en la etiqueta de cada electrodom\xE9stico para recibir
+    orientaci\xF3n personalizada sobre c\xF3mo crear rutinas de programaci\xF3n energ\xE9ticamente
+    eficientes basadas en el escenario de verano seleccionado."
+  - "En la mayor\xEDa de los electrodom\xE9sticos, la programaci\xF3n inteligente
+    puede ayudar a reducir los costes energ\xE9ticos y aliviar la demanda durante
+    las horas punta."
+  - "Aparecer\xE1n varias rutinas de programaci\xF3n recomendadas para cada electrodom\xE9stico.
+    Revise las opciones disponibles y seleccione los horarios que permitan maximizar
+    el ahorro energ\xE9tico y la flexibilidad en este escenario."
+  - "Cuando haya terminado de seleccionar las rutinas para cada electrodom\xE9stico,
+    puede pulsar el bot\xF3n \xABFinalizar y mostrar resultados\xBB para ver el resumen
+    de la rutina."
+  dialogues_DE:
+  - "Suchen Sie zun\xE4chst nach ebenen Fl\xE4chen in Ihrem Raum. Warten Sie, bis
+    gr\xFCne Fl\xE4chen geladen werden und auf dem Bildschirm erscheinen. Tippen
+    Sie anschlie\xDFend auf die Fl\xE4che, auf der das AR-Modell angezeigt werden
+    soll."
+  - "Sie k\xF6nnen das Modell mit Touch-Gesten bewegen, drehen und skalieren. Wenn
+    Sie zufrieden sind, tippen Sie auf den Umschalter f\xFCr die Modellmanipulation,
+    um die Bewegung zu deaktivieren und das System zu fixieren. Sie k\xF6nnen die
+    Manipulation sp\xE4ter wieder aktivieren, um das Modell neu zu positionieren."
+  - "Sie haben das Szenario \u201EKalter Wintertag\u201C ausgew\xE4hlt. In dieser
+    Simulation lernen Sie, wie Sie Haushaltsger\xE4te und Energiesysteme w\xE4hrend
+    hoher Temperaturen und Spitzenlastzeiten effizient steuern."
+  - "Sie k\xF6nnen nun auf die Tags der einzelnen Ger\xE4te klicken, um ma\xDFgeschneiderte
+    Hinweise zu erhalten, wie energieeffiziente Zeitpl\xE4ne basierend auf dem ausgew\xE4hlten
+    Sommerszenario erstellt werden."
+  - "F\xFCr die meisten Ger\xE4te kann eine intelligente Zeitplanung helfen, Energiekosten
+    zu senken und die Netzlast w\xE4hrend Spitzenzeiten zu reduzieren."
+  - "F\xFCr jedes Ger\xE4t werden mehrere empfohlene Zeitpl\xE4ne angezeigt. \xDCberpr\xFCfen
+    Sie die verf\xFCgbaren Optionen und w\xE4hlen Sie die Zeitpl\xE4ne aus, die darauf
+    abzielen, Energieeinsparungen und Flexibilit\xE4t innerhalb dieses Szenarios
+    zu maximieren."
+  - "Nachdem Sie die Routinen f\xFCr jedes Ger\xE4t ausgew\xE4hlt haben, k\xF6nnen
+    Sie auf die Schaltfl\xE4che \u201EBeenden und Ergebnisse anzeigen\u201C dr\xFCcken,
+    um eine Zusammenfassung der Routinen zu erhalten."
+  dialogues_SK:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -16010,7 +16090,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMax.y
@@ -16018,7 +16098,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMin.y
@@ -16026,7 +16106,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 1041.694
+      value: 1041.6938
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_SizeDelta.y
@@ -16074,7 +16154,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 1280
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.y
