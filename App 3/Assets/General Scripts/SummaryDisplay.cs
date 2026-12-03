@@ -9,15 +9,50 @@ public class SummaryDisplay : MonoBehaviour
     public TextMeshProUGUI washText;
     public TextMeshProUGUI acText;
     public TextMeshProUGUI dishText;
-
+    string evLabel, washLabel, acLabel, dishLabel;
     void Start()
     {
-        evText.text = $"EV Charger:\n{SelectionMemory.GetChoice("infoev")}";
+        switch (LanguageSwap.Current)
+        {
+            case "PT":
+                evLabel = "Carregador do VE";
+                washLabel = "Máquina de lavar roupa";
+                acLabel = "Ar condicionado";
+                dishLabel = "Máquina de lavar loiça";
+                break;
 
-        washText.text = $"Washing Machine:\n{SelectionMemory.GetChoice("infowash")}";
+            case "ES":
+                evLabel = "Cargador del VE";
+                washLabel = "Lavadora";
+                acLabel = "Aire acondicionado";
+                dishLabel = "Lavavajillas";
+                break;
 
-        acText.text = $"Air Conditioner:\n{SelectionMemory.GetChoice("infoac")}";
+            case "DE":
+                evLabel = "EV-Ladegerät";
+                washLabel = "Waschmaschine";
+                acLabel = "Klimaanlage";
+                dishLabel = "Geschirrspüler";
+                break;
 
-        dishText.text = $"Dishwasher:\n{SelectionMemory.GetChoice("infodish")}";
+            case "SK":
+                evLabel = "Nabíjačka EV";
+                washLabel = "Práčka";
+                acLabel = "Klimatizácia";
+                dishLabel = "Umývačka riadu";
+                break;
+
+            default:
+                evLabel = "EV Charger";
+                washLabel = "Washing Machine";
+                acLabel = "Air Conditioner";
+                dishLabel = "Dishwasher";
+                break;
+        }
+
+        evText.text = $"{evLabel}:\n{SelectionMemory.GetChoice("infoev")}";
+        washText.text = $"{washLabel}:\n{SelectionMemory.GetChoice("infowash")}";
+        acText.text = $"{acLabel}:\n{SelectionMemory.GetChoice("infoac")}";
+        dishText.text = $"{dishLabel}:\n{SelectionMemory.GetChoice("infodish")}";
     }
 }

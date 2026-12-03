@@ -1032,6 +1032,107 @@ MonoBehaviour:
   dialogueText: {fileID: 1438768641}
   nextButton: {fileID: 1438768640}
   nextButtonText: {fileID: 1438768638}
+  housemanipulation: {fileID: 0}
+  wash1: {fileID: 0}
+  wash2: {fileID: 0}
+  wash3: {fileID: 0}
+  wash4: {fileID: 0}
+  wash5: {fileID: 0}
+  washtwo1: {fileID: 0}
+  washtwo2: {fileID: 0}
+  washtwo3: {fileID: 0}
+  washtwo4: {fileID: 0}
+  washtwo5: {fileID: 0}
+  washtree1: {fileID: 0}
+  washtree2: {fileID: 0}
+  washtree3: {fileID: 0}
+  washtree4: {fileID: 0}
+  washtree5: {fileID: 0}
+  washingbutton1t1: {fileID: 0}
+  washingbutton1t2: {fileID: 0}
+  washingbutton2t1: {fileID: 0}
+  washingbutton2t2: {fileID: 0}
+  washingbutton3t1: {fileID: 0}
+  washingbutton3t2: {fileID: 0}
+  washingtxt1: {fileID: 0}
+  washingtxt2: {fileID: 0}
+  dish1: {fileID: 0}
+  dish2: {fileID: 0}
+  dish3: {fileID: 0}
+  dish4: {fileID: 0}
+  dish5: {fileID: 0}
+  dishtwo1: {fileID: 0}
+  dishtwo2: {fileID: 0}
+  dishtwo3: {fileID: 0}
+  dishtwo4: {fileID: 0}
+  dishtwo5: {fileID: 0}
+  dishtree1: {fileID: 0}
+  dishtree2: {fileID: 0}
+  dishtree3: {fileID: 0}
+  dishtree4: {fileID: 0}
+  dishtree5: {fileID: 0}
+  dishingbutton1t1: {fileID: 0}
+  dishingbutton1t2: {fileID: 0}
+  dishingbutton2t1: {fileID: 0}
+  dishingbutton2t2: {fileID: 0}
+  dishingbutton3t1: {fileID: 0}
+  dishingbutton3t2: {fileID: 0}
+  dishingtxt1: {fileID: 0}
+  dishingtxt2: {fileID: 0}
+  ac1: {fileID: 0}
+  ac2: {fileID: 0}
+  ac3: {fileID: 0}
+  ac4: {fileID: 0}
+  ac5: {fileID: 0}
+  actwo1: {fileID: 0}
+  acwo2: {fileID: 0}
+  actwo3: {fileID: 0}
+  actwo4: {fileID: 0}
+  actwo5: {fileID: 0}
+  actree1: {fileID: 0}
+  actree2: {fileID: 0}
+  actree3: {fileID: 0}
+  actree4: {fileID: 0}
+  actree5: {fileID: 0}
+  acingbutton1t1: {fileID: 0}
+  acingbutton1t2: {fileID: 0}
+  acingbutton2t1: {fileID: 0}
+  acingbutton2t2: {fileID: 0}
+  acingbutton3t1: {fileID: 0}
+  acingbutton3t2: {fileID: 0}
+  acingtxt1: {fileID: 0}
+  acingtxt2: {fileID: 0}
+  ev1: {fileID: 0}
+  ev2: {fileID: 0}
+  ev3: {fileID: 0}
+  ev4: {fileID: 0}
+  ev5: {fileID: 0}
+  evtwo1: {fileID: 0}
+  evwo2: {fileID: 0}
+  evtwo3: {fileID: 0}
+  evtwo4: {fileID: 0}
+  evtwo5: {fileID: 0}
+  evtree1: {fileID: 0}
+  evtree2: {fileID: 0}
+  evtree3: {fileID: 0}
+  evtree4: {fileID: 0}
+  evtree5: {fileID: 0}
+  evingbutton1t1: {fileID: 0}
+  evingbutton1t2: {fileID: 0}
+  evingbutton2t1: {fileID: 0}
+  evingbutton2t2: {fileID: 0}
+  evingbutton3t1: {fileID: 0}
+  evingbutton3t2: {fileID: 0}
+  evingtxt1: {fileID: 0}
+  evingtxt2: {fileID: 0}
+  refringtxt1: {fileID: 0}
+  refringtxt2: {fileID: 0}
+  refrigeratorpop: {fileID: 0}
+  washingpop: {fileID: 0}
+  evchargerpop: {fileID: 0}
+  acunitpop: {fileID: 0}
+  dishwasherpop: {fileID: 0}
+  finishresultspop: {fileID: 0}
   typingSpeed: 1e-20
   dialogues_EN: []
   dialogues_PT:
@@ -16158,7 +16259,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1301
+      value: -1483
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -17789,7 +17890,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -821, y: -257.11}
+  m_AnchoredPosition: {x: -821, y: -349}
   m_SizeDelta: {x: 852.626, y: 76.867}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1602359572
@@ -20012,7 +20113,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -821, y: 680}
+  m_AnchoredPosition: {x: -821, y: 766}
   m_SizeDelta: {x: 256.5465, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1783278684
